@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#f4f7fb"/>
+<rect width="1200" height="86" fill="#123f94"/>
+<text x="40" y="42" font-family="Arial" font-size="27" font-weight="700" fill="white">⚡ EV Battery Health Monitoring System</text>
+<text x="40" y="68" font-family="Arial" font-size="14" fill="#dbeafe">IoT-based real-time monitoring dashboard • ESP32 + sensors</text>
+<rect x="950" y="28" width="180" height="34" rx="17" fill="#dcfce7"/><text x="1040" y="51" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#166534">● Demo Mode</text>
+<g font-family="Arial">
+<g fill="white">
+<rect x="35" y="115" width="265" height="120" rx="15"/><rect x="315" y="115" width="265" height="120" rx="15"/><rect x="595" y="115" width="265" height="120" rx="15"/><rect x="875" y="115" width="290" height="120" rx="15"/>
+</g>
+<g fill="#6b7280" font-size="14">
+<text x="55" y="145">Battery Voltage</text><text x="335" y="145">Battery Current</text><text x="615" y="145">Power</text><text x="895" y="145">Temperature</text>
+</g>
+<g fill="#172033" font-size="32" font-weight="700">
+<text x="55" y="185">52.4 V</text><text x="335" y="185">7.2 A</text><text x="615" y="185">377.3 W</text><text x="895" y="185">31.5 °C</text>
+</g>
+<rect x="35" y="255" width="1130" height="55" rx="12" fill="#dcfce7"/>
+<text x="60" y="290" font-size="16" font-weight="700" fill="#166534">System normal. Monitoring battery parameters.</text>
+<g fill="white">
+<rect x="35" y="330" width="550" height="160" rx="15"/><rect x="615" y="330" width="550" height="160" rx="15"/>
+<rect x="35" y="510" width="550" height="160" rx="15"/><rect x="615" y="510" width="550" height="160" rx="15"/>
+</g>
+<g fill="#172033" font-size="16" font-weight="700">
+<text x="60" y="360">Battery Voltage</text><text x="640" y="360">Battery Current</text><text x="60" y="540">Temperature</text><text x="640" y="540">Power</text>
+</g>
+<g stroke="#2563eb" fill="none" stroke-width="3">
+<path d="M60 450 C120 400 150 430 210 390 S300 440 360 400 S450 415 555 380"/>
+<path d="M640 450 C700 410 760 440 815 395 S900 430 960 405 S1050 425 1135 385"/>
+<path d="M60 630 C120 600 180 620 240 590 S350 620 420 580 S500 600 555 570"/>
+<path d="M640 630 C700 590 760 620 820 570 S920 610 980 560 S1060 590 1135 550"/>
+</g>
+</g>
+</svg>
